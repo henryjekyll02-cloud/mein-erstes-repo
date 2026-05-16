@@ -10,3 +10,9 @@ Dieses Repository wurde erstellt, um den GitHub-Workflow zu lernen.
 
 Ein Pull Request (PR) ist ein Vorschlag, Änderungen in den Hauptcode aufzunehmen.
 Andere können die Änderungen prüfen, bevor sie übernommen werden.
+
+## Nächste Schritte
+
+- [ ] Ersten Pull Request einreichen
+- [ ] Den Review-Prozess kennenlernen
+- [ ] Erstes eigenes Projekt starten
